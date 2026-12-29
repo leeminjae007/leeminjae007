@@ -2,7 +2,13 @@
 
 I’m a graduate researcher at **Kyung Hee University**. I study how compact EEG models can generalize to new electrode layouts without retraining. My first-author paper on [DualBrain](https://github.com/leeminjae007/DualBrain), an EEG foundation model, was accepted at **ICLR 2027**.
 
-[Google Scholar](https://scholar.google.com/citations?user=YLG3oh4AAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/min-jae-lee007/) &nbsp;·&nbsp; [한국어](https://github.com/leeminjae007/leeminjae007/blob/main/README.ko.md)
+In a [virtual reality study](https://doi.org/10.3389/fnhum.2026.1777965), I mapped brain networks from EEG recordings and simulated the removal of key hubs. Alpha-band networks remained better connected during positive and negative emotional states than during a neutral state.
+
+<p>
+  <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/min-jae-lee007/" title="LinkedIn"><img src="./icons/linkedin.svg" width="32" height="32" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://github.com/leeminjae007/leeminjae007/blob/main/README.ko.md" title="한국어"><img src="./icons/ko.svg" width="32" height="32" alt="한국어"></a>
+</p>
 
 ## 🎓 Education
 
@@ -21,6 +27,7 @@ I’m a graduate researcher at **Kyung Hee University**. I study how compact EEG
 ## 💼 Experience
 
 - **Visiting Researcher** · [Oermann Lab](https://www.nyuolab.org/), NYU Langone Health · *Jul – Sep 2026*  
+  Received **full funding** from the **Global AI Frontier Lab** program for this three-month research visit.  
   Led the design, pretraining, and evaluation of DualBrain with researchers at NYU and Kyung Hee.
 - **Graduate Researcher** · [AIMs Lab](https://sites.google.com/view/khu-aims/home/), Kyung Hee University · *2025 – present*  
   Advised by Prof. Won Hee Lee.
@@ -47,6 +54,10 @@ I’m a graduate researcher at **Kyung Hee University**. I study how compact EEG
    [EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models](https://doi.org/10.1109/ICCE-Asia67487.2025.11263542)  
    *IEEE/IEIE International Conference on Consumer Electronics-Asia* (**ICCE-Asia 2025**) · [Poster](https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf)
 
+5. **Min Jae Lee**, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee  
+   EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality  
+   *Frontiers in Human Neuroscience* **(Under Review)**
+
 ## 🔬 Projects
 
 - **[DualBrain](https://github.com/leeminjae007/DualBrain)** · The 6.33M-parameter encoder achieved **73.68% mean balanced accuracy** across 11 datasets and 7 tasks.
@@ -54,9 +65,8 @@ I’m a graduate researcher at **Kyung Hee University**. I study how compact EEG
 - **[VR-EEG](https://github.com/leeminjae007/VR-EEG-code)** · EEG connectivity and graph analysis for emotion recognition in virtual reality.
 - **[Biosignal preprocessing](https://github.com/leeminjae007/Bio-signal-preprocessing)** · Tools and examples for processing ECG and EMG recordings.
 
-## 🏆 Awards & Research Support
+## 🏆 Awards
 
-- **Global AI Frontier Lab** · Full funding for a research visit to NYU Langone Health · *2026*
 - **Third Place** · [LINC 3.0 Capstone Design Competition](https://www.ideaboom.net/competition/comp-summary/view?comp_seq=87), Incheon National University · *2023*  
   Team SCOUT developed a model for [vendor-managed inventory in the Korean beef supply chain](https://www.ideaboom.net/project/project/view?comp_seq=87&seq=1450).
 

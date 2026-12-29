@@ -1,8 +1,14 @@
 ## 👋 이민재 · Min Jae Lee
 
-**경희대학교**에서 전극 배치가 달라져도 재학습 없이 사용할 수 있는 경량 뇌파 모델을 연구합니다. 제1저자로 쓴 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain) 논문이 **ICLR 2027**에 채택됐습니다.
+**경희대학교**에서 전극 배치가 달라져도 재학습 없이 사용할 수 있는 경량 뇌파 모델을 연구합니다. 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain)을 다룬 제1저자 논문이 **ICLR 2027**에 채택됐습니다.
 
-[Google Scholar](https://scholar.google.com/citations?user=YLG3oh4AAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/min-jae-lee007/) &nbsp;·&nbsp; [English](https://github.com/leeminjae007)
+[가상현실 뇌파 연구](https://doi.org/10.3389/fnhum.2026.1777965)에서는 감정에 따라 뇌 네트워크의 연결성이 어떻게 달라지는지 분석했습니다. 핵심 노드를 하나씩 제거하는 모의실험에서 긍정·부정 감정 상태의 알파 대역 네트워크가 중립 상태보다 연결성을 더 잘 유지했습니다.
+
+<p>
+  <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/min-jae-lee007/" title="LinkedIn"><img src="./icons/linkedin.svg" width="32" height="32" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://github.com/leeminjae007" title="English"><img src="./icons/en.svg" width="32" height="32" alt="English"></a>
+</p>
 
 ## 🎓 학력
 
@@ -21,6 +27,7 @@
 ## 💼 경력
 
 - **NYU Langone Health** · 신경외과 [Oermann Lab](https://www.nyuolab.org/) 방문연구원 · *2026.07 – 2026.09*  
+  **Global AI Frontier Lab** 프로그램에서 3개월간의 방문연구 경비를 **전액 지원**받았습니다.  
   뉴욕대·경희대 공동연구에서 DualBrain의 설계와 사전학습, 평가를 주도했습니다.
 - **경희대학교** · [AIMs Lab](https://sites.google.com/view/khu-aims/home/) 석사과정 연구원 · *2025 – 현재*  
   지도교수 이원희
@@ -47,6 +54,10 @@
    [EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models](https://doi.org/10.1109/ICCE-Asia67487.2025.11263542)  
    *IEEE/IEIE International Conference on Consumer Electronics-Asia* (**ICCE-Asia 2025**) · [포스터](https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf)
 
+5. **Min Jae Lee**, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee  
+   EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality  
+   *Frontiers in Human Neuroscience* **(Under Review)**
+
 ## 🔬 연구 프로젝트
 
 - **[DualBrain](https://github.com/leeminjae007/DualBrain)** · 633만 개의 파라미터로 7개 과제, 11개 데이터셋에서 **평균 균형 정확도 73.68%**를 기록한 뇌파 파운데이션 모델입니다.
@@ -54,9 +65,8 @@
 - **[VR-EEG](https://github.com/leeminjae007/VR-EEG-code)** · 뇌파의 기능적 연결성과 그래프 지표로 가상현실에서 경험한 감정을 분류합니다.
 - **[생체신호 전처리](https://github.com/leeminjae007/Bio-signal-preprocessing)** · 심전도와 근전도 전처리에 사용한 도구와 예제를 정리했습니다.
 
-## 🏆 수상 및 연구 지원
+## 🏆 수상
 
-- **Global AI Frontier Lab** · NYU Langone Health 방문연구 경비 전액 지원 · *2026*
 - **인천대학교 [LINC 3.0 캡스톤디자인 경진대회](https://www.ideaboom.net/competition/comp-summary/view?comp_seq=87) 팀 3위** · *2023*  
   SCOUT 팀에서 [부위별 기대이익을 고려한 한우 유통 재고관리 모델](https://www.ideaboom.net/project/project/view?comp_seq=87&seq=1450)을 개발했습니다.
 

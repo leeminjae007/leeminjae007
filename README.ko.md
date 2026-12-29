@@ -1,8 +1,8 @@
 ## 👋 이민재 · Min Jae Lee
 
-**경희대학교**에서 전극 배치가 달라져도 재학습 없이 사용할 수 있는 경량 뇌파 모델을 연구합니다. 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain)을 개발했고, 제1저자로 작성한 논문이 **ICLR 2027**에 채택됐습니다.
+**경희대학교**에서 전극 배치가 달라져도 재학습 없이 사용할 수 있는 경량 뇌파 모델을 연구합니다. 제1저자로 쓴 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain) 논문이 **ICLR 2027**에 채택됐습니다.
 
-[Google Scholar](https://scholar.google.com/citations?user=YLG3oh4AAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/min-jae-lee007/) &nbsp;·&nbsp; [AIMs Lab](https://sites.google.com/view/khu-aims/home/) &nbsp;·&nbsp; [English](https://github.com/leeminjae007)
+[Google Scholar](https://scholar.google.com/citations?user=YLG3oh4AAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/min-jae-lee007/) &nbsp;·&nbsp; [English](https://github.com/leeminjae007)
 
 ## 🎓 학력
 
@@ -11,9 +11,8 @@
 
 ## 🛠️ 기술 및 연구 역량
 
-<img src="https://img.shields.io/badge/Python-346998?style=for-the-badge&amp;logo=python&amp;logoColor=ffdd54" height="25" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="25" alt="C++"> <img src="https://img.shields.io/badge/MATLAB-B5481D?style=for-the-badge" height="25" alt="MATLAB"> <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="25" alt="Git"><br>
-<img src="https://img.shields.io/badge/PyTorch-D84124?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" height="25" alt="PyTorch"> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" height="25" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-315DA6?style=for-the-badge&amp;logo=scipy&amp;logoColor=white" height="25" alt="SciPy"> <img src="https://img.shields.io/badge/scikit--learn-176D85?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" height="25" alt="scikit-learn"><br>
-<img src="https://img.shields.io/badge/MNE--Python-375884?style=for-the-badge" height="25" alt="MNE-Python"> <img src="https://img.shields.io/badge/EEGLAB-087F77?style=for-the-badge" height="25" alt="EEGLAB"> <img src="https://img.shields.io/badge/FreeSurfer-495D87?style=for-the-badge" height="25" alt="FreeSurfer"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD65C?style=for-the-badge&amp;logo=huggingface&amp;logoColor=222222" height="25" alt="Hugging Face">
+<img src="https://img.shields.io/badge/Python-346998?style=for-the-badge&amp;logo=python&amp;logoColor=ffdd54" height="24" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="24" alt="C++"> <img src="https://img.shields.io/badge/MATLAB-B5481D?style=for-the-badge" height="24" alt="MATLAB"> <img src="https://img.shields.io/badge/PyTorch-D84124?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" height="24" alt="PyTorch"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD65C?style=for-the-badge&amp;logo=huggingface&amp;logoColor=222222" height="24" alt="Hugging Face"> <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="24" alt="Git"><br>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" height="24" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-315DA6?style=for-the-badge&amp;logo=scipy&amp;logoColor=white" height="24" alt="SciPy"> <img src="https://img.shields.io/badge/scikit--learn-176D85?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" height="24" alt="scikit-learn"> <img src="https://img.shields.io/badge/MNE--Python-375884?style=for-the-badge" height="24" alt="MNE-Python"> <img src="https://img.shields.io/badge/EEGLAB-087F77?style=for-the-badge" height="24" alt="EEGLAB"> <img src="https://img.shields.io/badge/FreeSurfer-495D87?style=for-the-badge" height="24" alt="FreeSurfer">
 
 - **딥러닝** · 뇌파 파운데이션 모델, 자기지도학습, PyTorch DDP 분산 학습
 - **생체신호 처리** · 뇌파(EEG)·심전도(ECG)·근전도(EMG) 전처리, 웨이블릿 분석, 주파수별 신호 간 동조성 분석

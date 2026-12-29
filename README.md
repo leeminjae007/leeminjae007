@@ -1,8 +1,8 @@
 ## 👋 Min Jae Lee · 이민재
 
-I’m a graduate researcher at **Kyung Hee University**. I study how to build compact EEG models that work with new electrode layouts without retraining. My first-author paper on [DualBrain](https://github.com/leeminjae007/DualBrain), an EEG foundation model, was accepted at **ICLR 2027**.
+I’m a graduate researcher at **Kyung Hee University**. I study how compact EEG models can generalize to new electrode layouts without retraining. My first-author paper on [DualBrain](https://github.com/leeminjae007/DualBrain), an EEG foundation model, was accepted at **ICLR 2027**.
 
-[Google Scholar](https://scholar.google.com/citations?user=YLG3oh4AAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/min-jae-lee007/) &nbsp;·&nbsp; [AIMs Lab](https://sites.google.com/view/khu-aims/home/) &nbsp;·&nbsp; [한국어](https://github.com/leeminjae007/leeminjae007/blob/main/README.ko.md)
+[Google Scholar](https://scholar.google.com/citations?user=YLG3oh4AAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/min-jae-lee007/) &nbsp;·&nbsp; [한국어](https://github.com/leeminjae007/leeminjae007/blob/main/README.ko.md)
 
 ## 🎓 Education
 
@@ -11,9 +11,8 @@ I’m a graduate researcher at **Kyung Hee University**. I study how to build co
 
 ## 🛠️ Tools & Skills
 
-<img src="https://img.shields.io/badge/Python-346998?style=for-the-badge&amp;logo=python&amp;logoColor=ffdd54" height="25" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="25" alt="C++"> <img src="https://img.shields.io/badge/MATLAB-B5481D?style=for-the-badge" height="25" alt="MATLAB"> <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="25" alt="Git"><br>
-<img src="https://img.shields.io/badge/PyTorch-D84124?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" height="25" alt="PyTorch"> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" height="25" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-315DA6?style=for-the-badge&amp;logo=scipy&amp;logoColor=white" height="25" alt="SciPy"> <img src="https://img.shields.io/badge/scikit--learn-176D85?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" height="25" alt="scikit-learn"><br>
-<img src="https://img.shields.io/badge/MNE--Python-375884?style=for-the-badge" height="25" alt="MNE-Python"> <img src="https://img.shields.io/badge/EEGLAB-087F77?style=for-the-badge" height="25" alt="EEGLAB"> <img src="https://img.shields.io/badge/FreeSurfer-495D87?style=for-the-badge" height="25" alt="FreeSurfer"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD65C?style=for-the-badge&amp;logo=huggingface&amp;logoColor=222222" height="25" alt="Hugging Face">
+<img src="https://img.shields.io/badge/Python-346998?style=for-the-badge&amp;logo=python&amp;logoColor=ffdd54" height="24" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="24" alt="C++"> <img src="https://img.shields.io/badge/MATLAB-B5481D?style=for-the-badge" height="24" alt="MATLAB"> <img src="https://img.shields.io/badge/PyTorch-D84124?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" height="24" alt="PyTorch"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD65C?style=for-the-badge&amp;logo=huggingface&amp;logoColor=222222" height="24" alt="Hugging Face"> <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="24" alt="Git"><br>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" height="24" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-315DA6?style=for-the-badge&amp;logo=scipy&amp;logoColor=white" height="24" alt="SciPy"> <img src="https://img.shields.io/badge/scikit--learn-176D85?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" height="24" alt="scikit-learn"> <img src="https://img.shields.io/badge/MNE--Python-375884?style=for-the-badge" height="24" alt="MNE-Python"> <img src="https://img.shields.io/badge/EEGLAB-087F77?style=for-the-badge" height="24" alt="EEGLAB"> <img src="https://img.shields.io/badge/FreeSurfer-495D87?style=for-the-badge" height="24" alt="FreeSurfer">
 
 - **Deep learning** · Self-supervised learning, EEG foundation models, distributed training with PyTorch DDP
 - **Signal processing** · EEG, ECG, and EMG preprocessing, wavelet analysis, and spectral coherence

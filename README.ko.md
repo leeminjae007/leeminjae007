@@ -2,7 +2,7 @@
 
 **경희대학교**에서 전극 배치가 달라져도 재학습 없이 사용할 수 있는 경량 뇌파 모델을 연구합니다. 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain)을 다룬 제1저자 논문이 **ICLR 2027**에 채택됐습니다.
 
-[가상현실 뇌파 연구](https://doi.org/10.3389/fnhum.2026.1777965)에서는 감정에 따라 뇌 네트워크의 연결성이 어떻게 달라지는지 분석했습니다. 핵심 노드를 하나씩 제거하는 모의실험에서 긍정·부정 감정 상태의 알파 대역 네트워크가 중립 상태보다 연결성을 더 잘 유지했습니다.
+[가상현실과 감정에 관한 연구](https://doi.org/10.3389/fnhum.2026.1777965)에서는 참여자들이 VR 영상을 시청하는 동안 기록한 뇌파로 감정 상태에 따른 뇌 네트워크의 복원력을 비교했습니다. 현재 심사 중인 연구에서는 실제 환경과 가상현실에서 가야금을 연주할 때 시각·촉각 피드백에 따라 뇌파 반응이 어떻게 달라지는지 분석했습니다.
 
 <p>
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;

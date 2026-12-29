@@ -1,6 +1,6 @@
 ## 👋 Min Jae Lee · 이민재
 
-At a startup, I helped develop business plans for AI products and built models for MVPs. I now research medical AI as a graduate student at **Kyung Hee University**, focusing on [EEG-based brain network analysis](https://doi.org/10.3389/fnhum.2026.1777965) and [EEG foundation models](https://github.com/leeminjae007/DualBrain). I’ve also preprocessed **EEG, ECG, and EMG** recordings across multiple projects.
+At a startup, I helped develop business plans for AI products and built models for MVPs. I now research medical AI as a graduate student at **Kyung Hee University**, focusing on [EEG-based brain network analysis](https://doi.org/10.3389/fnhum.2026.1777965) and [EEG foundation models](https://github.com/leeminjae007/DualBrain).
 
 <p>
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;
@@ -29,10 +29,9 @@ At a startup, I helped develop business plans for AI products and built models f
   Led the design, pretraining, and evaluation of DualBrain with researchers at NYU and Kyung Hee.
 - **Graduate Researcher** · [AIMs Lab](https://sites.google.com/view/khu-aims/home/), Kyung Hee University · *2025 – present*  
   Advised by Prof. Won Hee Lee.
-- **AI Business Development Associate** · APMetalabs · *2024*  
-  Built an X-ray inspection prototype to detect foreign objects in baked goods.
-- **Data Labeling Team Intern** · Bomsup · *Nov 2023 – Feb 2024*  
-  Improved data labeling and review interfaces in React.
+- **AI Business Development Associate** · APMetalabs · *Nov 2023 – Nov 2024*  
+  Contributed to AI business planning and developed machine learning models for minimum viable products (MVPs).
+
 
 ## 📚 Publications
 

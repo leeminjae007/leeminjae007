@@ -1,6 +1,6 @@
 ## 👋 Min Jae Lee · 이민재
 
-After building AI prototypes at a startup, I joined **Kyung Hee University** as a graduate researcher in medical AI. My first-author papers cover [EEG network resilience](https://doi.org/10.3389/fnhum.2026.1777965) and [DualBrain](https://github.com/leeminjae007/DualBrain), an EEG foundation model (**ICLR 2027**). I have extensive experience preprocessing **EEG, ECG, and EMG** signals.
+At a startup, I helped develop business plans for AI products and built models for MVPs. I now research medical AI as a graduate student at **Kyung Hee University**, focusing on [EEG-based brain network analysis](https://doi.org/10.3389/fnhum.2026.1777965) and [EEG foundation models](https://github.com/leeminjae007/DualBrain). I’ve also preprocessed **EEG, ECG, and EMG** recordings across multiple projects.
 
 <p>
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;

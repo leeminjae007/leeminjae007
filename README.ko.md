@@ -1,6 +1,6 @@
 ## 👋 이민재 · Min Jae Lee
 
-스타트업에서 AI 프로토타입을 개발했고, 현재는 **경희대학교** 대학원에서 의료 AI를 연구합니다. [뇌파 기반 뇌 네트워크 분석](https://doi.org/10.3389/fnhum.2026.1777965)과 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain)(**ICLR 2027**)에 관한 논문을 제1저자로 썼습니다. 여러 연구에서 **뇌파(EEG)·심전도(ECG)·근전도(EMG)** 데이터를 직접 전처리했습니다.
+스타트업에서 AI 사업 기획에 참여하고 MVP용 모델을 개발했습니다. 현재는 **경희대학교** 대학원에서 의료 AI를 연구하며, 특히 [뇌파 기반 뇌 네트워크 분석](https://doi.org/10.3389/fnhum.2026.1777965)과 [뇌파 파운데이션 모델](https://github.com/leeminjae007/DualBrain)에 관심을 두고 있습니다. 여러 연구에서 **뇌파(EEG)·심전도(ECG)·근전도(EMG)** 데이터를 직접 전처리했습니다.
 
 <p>
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;

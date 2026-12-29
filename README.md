@@ -1,8 +1,6 @@
 ## 👋 Min Jae Lee · 이민재
 
-I’m a graduate researcher at **Kyung Hee University**. I study how compact EEG models can generalize to new electrode layouts without retraining. My first-author paper on [DualBrain](https://github.com/leeminjae007/DualBrain), an EEG foundation model, was accepted at **ICLR 2027**.
-
-I analyzed EEG recordings from participants watching VR videos to study [how brain network resilience varies with emotion](https://doi.org/10.3389/fnhum.2026.1777965). In a second study (under review), I examined how EEG responses varied with visual and tactile feedback as participants played a real or virtual gayageum, a traditional Korean zither.
+After building AI prototypes at a startup, I joined **Kyung Hee University** as a graduate researcher in medical AI. My first-author papers cover [EEG network resilience](https://doi.org/10.3389/fnhum.2026.1777965) and [DualBrain](https://github.com/leeminjae007/DualBrain), an EEG foundation model (**ICLR 2027**). I have extensive experience preprocessing **EEG, ECG, and EMG** signals.
 
 <p>
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;

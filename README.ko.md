@@ -1,8 +1,6 @@
 ## 👋 이민재 · Min Jae Lee
 
-**경희대학교**에서 전극 배치가 달라져도 재학습 없이 사용할 수 있는 경량 뇌파 모델을 연구합니다. 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain)을 다룬 제1저자 논문이 **ICLR 2027**에 채택됐습니다.
-
-[가상현실과 감정에 관한 연구](https://doi.org/10.3389/fnhum.2026.1777965)에서는 참여자들이 VR 영상을 시청하는 동안 기록한 뇌파로 감정 상태에 따른 뇌 네트워크의 복원력을 비교했습니다. 현재 심사 중인 연구에서는 실제 환경과 가상현실에서 가야금을 연주할 때 시각·촉각 피드백에 따라 뇌파 반응이 어떻게 달라지는지 분석했습니다.
+스타트업에서 AI 프로토타입을 개발했고, 현재는 **경희대학교** 대학원에서 의료 AI를 연구합니다. [뇌파 기반 뇌 네트워크 분석](https://doi.org/10.3389/fnhum.2026.1777965)과 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain)(**ICLR 2027**)에 관한 논문을 제1저자로 썼습니다. 여러 연구에서 **뇌파(EEG)·심전도(ECG)·근전도(EMG)** 데이터를 직접 전처리했습니다.
 
 <p>
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;

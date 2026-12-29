@@ -64,10 +64,10 @@ I’m a master’s student in AI at **Kyung Hee University**, advised by Prof. W
 ## Background
 
 <table width="100%">
-  <tr><th width="20%" align="left">Period</th><th width="80%" align="left">Experience & education</th></tr>
-  <tr><td width="20%" align="left">2025–present</td><td width="80%" align="left"><strong>Kyung Hee University</strong> · M.S. student in Artificial Intelligence, <a href="https://sites.google.com/view/khu-aims/home/">AIMS Lab</a></td></tr>
-  <tr><td width="20%" align="left">2025</td><td width="80%" align="left"><strong>NYU Langone Health</strong> · Visiting researcher, <a href="https://www.nyuolab.org/">Oermann Lab</a></td></tr>
-  <tr><td width="20%" align="left">2024</td><td width="80%" align="left"><strong>APMetalabs</strong> · Prototyped foreign object detection in food X-ray images</td></tr>
-  <tr><td width="20%" align="left">2023–2024</td><td width="80%" align="left"><strong>Bomsup</strong> · Improved data labeling and review tools with React</td></tr>
-  <tr><td width="20%" align="left">2018–2024</td><td width="80%" align="left"><strong>Incheon National University</strong> · B.S. in Industrial & Management Engineering</td></tr>
+  <tr><th width="20%" align="left">Period</th><th width="10000" align="left">Experience & education</th></tr>
+  <tr><td width="20%" align="left">2025–present</td><td width="10000" align="left"><strong>Kyung Hee University</strong> · M.S. student in Artificial Intelligence, <a href="https://sites.google.com/view/khu-aims/home/">AIMS Lab</a></td></tr>
+  <tr><td width="20%" align="left">2025</td><td width="10000" align="left"><strong>NYU Langone Health</strong> · Visiting researcher, <a href="https://www.nyuolab.org/">Oermann Lab</a></td></tr>
+  <tr><td width="20%" align="left">2024</td><td width="10000" align="left"><strong>APMetalabs</strong> · Prototyped foreign object detection in food X-ray images</td></tr>
+  <tr><td width="20%" align="left">2023–2024</td><td width="10000" align="left"><strong>Bomsup</strong> · Improved data labeling and review tools with React</td></tr>
+  <tr><td width="20%" align="left">2018–2024</td><td width="10000" align="left"><strong>Incheon National University</strong> · B.S. in Industrial & Management Engineering</td></tr>
 </table>

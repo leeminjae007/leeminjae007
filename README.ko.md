@@ -64,10 +64,10 @@
 ## 경력 및 학력
 
 <table width="100%">
-  <tr><th width="20%" align="left">기간</th><th width="80%" align="left">소속 및 주요 활동</th></tr>
-  <tr><td width="20%" align="left">2025–현재</td><td width="80%" align="left"><strong>경희대학교</strong> · 인공지능학과 석사과정, <a href="https://sites.google.com/view/khu-aims/home/">AIMS Lab</a></td></tr>
-  <tr><td width="20%" align="left">2025</td><td width="80%" align="left"><strong>NYU Langone Health</strong> · 신경외과 <a href="https://www.nyuolab.org/">Oermann Lab</a> 방문연구원</td></tr>
-  <tr><td width="20%" align="left">2024</td><td width="80%" align="left"><strong>APMetalabs</strong> · 식품 X선 영상에서 이물질을 검출하는 AI 프로토타입 개발</td></tr>
-  <tr><td width="20%" align="left">2023–2024</td><td width="80%" align="left"><strong>봄숲</strong> · React 기반 데이터 라벨링·검수 도구 개선</td></tr>
-  <tr><td width="20%" align="left">2018–2024</td><td width="80%" align="left"><strong>인천대학교</strong> · 산업경영공학과 학사</td></tr>
+  <tr><th width="20%" align="left">기간</th><th width="10000" align="left">소속 및 주요 활동</th></tr>
+  <tr><td width="20%" align="left">2025–현재</td><td width="10000" align="left"><strong>경희대학교</strong> · 인공지능학과 석사과정, <a href="https://sites.google.com/view/khu-aims/home/">AIMS Lab</a></td></tr>
+  <tr><td width="20%" align="left">2025</td><td width="10000" align="left"><strong>NYU Langone Health</strong> · 신경외과 <a href="https://www.nyuolab.org/">Oermann Lab</a> 방문연구원</td></tr>
+  <tr><td width="20%" align="left">2024</td><td width="10000" align="left"><strong>APMetalabs</strong> · 식품 X선 영상에서 이물질을 검출하는 AI 프로토타입 개발</td></tr>
+  <tr><td width="20%" align="left">2023–2024</td><td width="10000" align="left"><strong>봄숲</strong> · React 기반 데이터 라벨링·검수 도구 개선</td></tr>
+  <tr><td width="20%" align="left">2018–2024</td><td width="10000" align="left"><strong>인천대학교</strong> · 산업경영공학과 학사</td></tr>
 </table>

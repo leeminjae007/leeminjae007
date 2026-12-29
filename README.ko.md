@@ -1,73 +1,67 @@
-<p align="center">
-<picture>
-  <source media="(max-width: 560px)" srcset="./assets/header-small.svg">
-  <img src="./assets/header.svg" width="100%" alt="Min Jae Lee · 이민재 — EEG foundation models and medical time series">
-</picture>
-</p>
+## 👋 이민재 · Min Jae Lee
 
-<p align="center">
-  <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ"><img height="24" src="./assets/scholar.svg" alt="Google Scholar"></a>&nbsp;
-  <a href="https://sites.google.com/view/khu-aims/home/"><img height="24" src="./assets/lab.svg" alt="AIMS Lab"></a>&nbsp;
-  <a href="https://github.com/leeminjae007"><img height="24" src="./assets/en.svg" alt="English"></a>
-</p>
+**경희대학교**에서 전극 배치가 달라져도 재학습 없이 사용할 수 있는 경량 뇌파 모델을 연구합니다. 뇌파 파운데이션 모델 [DualBrain](https://github.com/leeminjae007/DualBrain)을 개발했고, 제1저자로 작성한 논문이 **ICLR 2027**에 채택됐습니다.
 
-**경희대학교 인공지능학과** 석사과정에서 이원희 교수님의 지도를 받으며 뇌파 파운데이션 모델을 연구합니다. **NYU Langone Health** [Oermann Lab](https://www.nyuolab.org/)에서 방문연구원으로 일하며 경량 뇌파 모델 **DualBrain** 연구를 시작했습니다. 전극 배치가 서로 다른 데이터셋에 하나의 모델을 적용하는 데 집중했습니다.
+[Google Scholar](https://scholar.google.com/citations?user=YLG3oh4AAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/min-jae-lee007/) &nbsp;·&nbsp; [AIMs Lab](https://sites.google.com/view/khu-aims/home/) &nbsp;·&nbsp; [English](https://github.com/leeminjae007)
 
-## 주요 연구 및 논문
+## 🎓 학력
 
-<table>
-  <tr>
-    <td align="center" width="20%"><a href="https://openreview.net/forum?id=1nCeO53bQq"><img src="./assets/dualbrain.svg" width="156" alt="ICLR 2027"></a></td>
-    <td width="80%">
-      ICLR 2027 &nbsp;·&nbsp; <a href="https://openreview.net/forum?id=1nCeO53bQq">OpenReview</a> · <a href="https://github.com/leeminjae007/DualBrain">코드</a><br>
-      <strong>DualBrain: Modeling Bidirectional Spatiotemporal Dependencies in EEG Foundation Models</strong><br>
-      <sub><b>Minjae Lee</b>, Hyeonsu Kim, Xujin Chris Liu, Eric Karl Oermann, Won Hee Lee</sub>
-      <p>시간축과 전극축을 서로 다른 순서로 처리하는 두 경로를 결합했습니다. 633만 개의 파라미터로 7개 과제, 11개 데이터셋에서 <b>평균 균형 정확도 73.68%</b>를 기록했습니다.</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="20%"><a href="https://doi.org/10.3389/fnhum.2026.1777965"><img src="./assets/resilience.svg" width="156" alt="Frontiers in Human Neuroscience · 2026"></a></td>
-    <td width="80%">
-      Frontiers in Human Neuroscience · 2026 &nbsp;·&nbsp; <a href="https://doi.org/10.3389/fnhum.2026.1777965">논문</a><br>
-      <strong>Topological resilience of EEG-based functional networks during virtual reality-induced emotional states</strong><br>
-      <sub><b>Min Jae Lee</b>, Gang Wang, Won Hee Lee</sub>
-      <p>핵심 노드를 제거하는 모의실험에서 긍정·부정 감정 상태의 알파 대역 네트워크가 중립 상태보다 연결성을 더 잘 유지했습니다.</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="20%"><a href="https://doi.org/10.1038/s41598-025-23573-z"><img src="./assets/connectivity.svg" width="156" alt="Scientific Reports · 2025"></a></td>
-    <td width="80%">
-      Scientific Reports · 2025 &nbsp;·&nbsp; <a href="https://doi.org/10.1038/s41598-025-23573-z">논문</a> · <a href="https://github.com/khu-aims/VR-EEG-code">코드</a><br>
-      <strong>Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition</strong><br>
-      <sub>Hye Jeong Jo, <b>Min Jae Lee</b>, Won Hee Lee</sub>
-      <p>전극 간 연결성과 뇌 네트워크의 그래프 지표를 결합해 가상현실에서 경험한 긍정·부정 감정을 분류했습니다.</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="20%"><a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542"><img src="./assets/survey.svg" width="156" alt="IEEE/IEIE ICCE-Asia · 2025"></a></td>
-    <td width="80%">
-      IEEE/IEIE ICCE-Asia · 2025 &nbsp;·&nbsp; <a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">논문</a> · <a href="https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf">포스터</a><br>
-      <strong>EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models</strong><br>
-      <sub>Yeonwoo Kim, <b>Min Jae Lee</b>, Won Hee Lee</sub>
-      <p>여러 언어 모델이 참여자별 뇌파 패턴을 해석하고 사용자 경험에 맞춰 설문 문항을 생성하는 4단계 시스템을 설계했습니다.</p>
-    </td>
-  </tr>
-</table>
+- **경희대학교** · 인공지능학과 석사과정 · *2025.03 – 2027.02 졸업 예정*
+- **인천대학교** · 산업경영공학과 학사 · *2018.03 – 2024.02*
 
-## 다른 프로젝트
+## 🛠️ 기술 및 연구 역량
 
-- **[EEG-JEPA](https://github.com/leeminjae007/EEG-JEPA)** – 전극 위치와 시간에 따라 뇌파의 일부를 가리고, 주변 신호로 가려진 부분의 잠재 표현을 예측합니다.
-- **[생체신호 전처리](https://github.com/leeminjae007/Bio-signal-preprocessing)** – 심전도(ECG)와 근전도(EMG)를 전처리하고 분석하는 데 사용한 도구와 예제를 정리했습니다.
+<img src="https://img.shields.io/badge/Python-346998?style=for-the-badge&amp;logo=python&amp;logoColor=ffdd54" height="25" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="25" alt="C++"> <img src="https://img.shields.io/badge/MATLAB-B5481D?style=for-the-badge" height="25" alt="MATLAB"> <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="25" alt="Git"><br>
+<img src="https://img.shields.io/badge/PyTorch-D84124?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" height="25" alt="PyTorch"> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" height="25" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-315DA6?style=for-the-badge&amp;logo=scipy&amp;logoColor=white" height="25" alt="SciPy"> <img src="https://img.shields.io/badge/scikit--learn-176D85?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" height="25" alt="scikit-learn"><br>
+<img src="https://img.shields.io/badge/MNE--Python-375884?style=for-the-badge" height="25" alt="MNE-Python"> <img src="https://img.shields.io/badge/EEGLAB-087F77?style=for-the-badge" height="25" alt="EEGLAB"> <img src="https://img.shields.io/badge/FreeSurfer-495D87?style=for-the-badge" height="25" alt="FreeSurfer"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD65C?style=for-the-badge&amp;logo=huggingface&amp;logoColor=222222" height="25" alt="Hugging Face">
 
-**모델 개발** &nbsp; <code>Python</code> <code>PyTorch</code> &nbsp; **뇌파 및 MRI 분석** &nbsp; <code>MATLAB</code> <code>EEGLAB</code> <code>FreeSurfer</code>
+- **딥러닝** · 뇌파 파운데이션 모델, 자기지도학습, PyTorch DDP 분산 학습
+- **생체신호 처리** · 뇌파(EEG)·심전도(ECG)·근전도(EMG) 전처리, 웨이블릿 분석, 주파수별 신호 간 동조성 분석
+- **뇌영상 분석** · MRI·fMRI 전처리, 대뇌피질 형태 분석, 뇌 네트워크 분석
 
-## 경력 및 학력
+## 💼 경력
 
-<table width="100%">
-  <tr><th width="20%" align="left">기간</th><th width="10000" align="left">소속 및 주요 활동</th></tr>
-  <tr><td width="20%" align="left">2025–현재</td><td width="10000" align="left"><strong>경희대학교</strong> · 인공지능학과 석사과정, <a href="https://sites.google.com/view/khu-aims/home/">AIMS Lab</a></td></tr>
-  <tr><td width="20%" align="left">2025</td><td width="10000" align="left"><strong>NYU Langone Health</strong> · 신경외과 <a href="https://www.nyuolab.org/">Oermann Lab</a> 방문연구원</td></tr>
-  <tr><td width="20%" align="left">2024</td><td width="10000" align="left"><strong>APMetalabs</strong> · 식품 X선 영상에서 이물질을 검출하는 AI 프로토타입 개발</td></tr>
-  <tr><td width="20%" align="left">2023–2024</td><td width="10000" align="left"><strong>봄숲</strong> · React 기반 데이터 라벨링·검수 도구 개선</td></tr>
-  <tr><td width="20%" align="left">2018–2024</td><td width="10000" align="left"><strong>인천대학교</strong> · 산업경영공학과 학사</td></tr>
-</table>
+- **NYU Langone Health** · 신경외과 [Oermann Lab](https://www.nyuolab.org/) 방문연구원 · *2026.07 – 2026.09*  
+  뉴욕대·경희대 공동연구에서 DualBrain의 설계와 사전학습, 평가를 주도했습니다.
+- **경희대학교** · [AIMs Lab](https://sites.google.com/view/khu-aims/home/) 석사과정 연구원 · *2025 – 현재*  
+  지도교수 이원희
+- **APMetalabs** · AI 신사업 기획 · *2024*  
+  제빵 제품의 X선 영상에서 이물질을 검출하는 프로토타입을 개발했습니다.
+- **봄숲** · 데이터 라벨링 개발팀 인턴 · *2023.11 – 2024.02*  
+  React로 데이터 라벨링과 검수 화면을 개선했습니다.
+
+## 📚 논문
+
+1. **Minjae Lee**, Hyeonsu Kim, Xujin Chris Liu, Eric Karl Oermann, Won Hee Lee  
+   [DualBrain: Modeling Bidirectional Spatiotemporal Dependencies in EEG Foundation Models](https://openreview.net/forum?id=1nCeO53bQq)  
+   *International Conference on Learning Representations* (**ICLR 2027**) · 채택 · [코드](https://github.com/leeminjae007/DualBrain)
+
+2. **Min Jae Lee**, Gang Wang, Won Hee Lee  
+   [Topological resilience of EEG-based functional networks during virtual reality-induced emotional states](https://doi.org/10.3389/fnhum.2026.1777965)  
+   *Frontiers in Human Neuroscience*, 20, 1777965 (2026)
+
+3. Hye Jeong Jo, **Min Jae Lee**, Won Hee Lee  
+   [Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition](https://doi.org/10.1038/s41598-025-23573-z)  
+   *Scientific Reports*, 15, 39965 (2025) · [코드](https://github.com/khu-aims/VR-EEG-code)
+
+4. Yeonwoo Kim, **Min Jae Lee**, Won Hee Lee  
+   [EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models](https://doi.org/10.1109/ICCE-Asia67487.2025.11263542)  
+   *IEEE/IEIE International Conference on Consumer Electronics-Asia* (**ICCE-Asia 2025**) · [포스터](https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf)
+
+## 🔬 연구 프로젝트
+
+- **[DualBrain](https://github.com/leeminjae007/DualBrain)** · 633만 개의 파라미터로 7개 과제, 11개 데이터셋에서 **평균 균형 정확도 73.68%**를 기록한 뇌파 파운데이션 모델입니다.
+- **[EEG-JEPA](https://github.com/leeminjae007/EEG-JEPA)** · 전극 위치와 시간을 기준으로 신호 일부를 가리고, 주변 신호로 가려진 구간의 잠재 표현을 예측합니다.
+- **[VR-EEG](https://github.com/leeminjae007/VR-EEG-code)** · 뇌파의 기능적 연결성과 그래프 지표로 가상현실에서 경험한 감정을 분류합니다.
+- **[생체신호 전처리](https://github.com/leeminjae007/Bio-signal-preprocessing)** · 심전도와 근전도 전처리에 사용한 도구와 예제를 정리했습니다.
+
+## 🏆 수상 및 연구 지원
+
+- **Global AI Frontier Lab** · NYU Langone Health 방문연구 경비 전액 지원 · *2026*
+- **인천대학교 [LINC 3.0 캡스톤디자인 경진대회](https://www.ideaboom.net/competition/comp-summary/view?comp_seq=87) 팀 3위** · *2023*  
+  SCOUT 팀에서 [부위별 기대이익을 고려한 한우 유통 재고관리 모델](https://www.ideaboom.net/project/project/view?comp_seq=87&seq=1450)을 개발했습니다.
+
+## 📜 자격 및 어학
+
+- **OPIc 영어** · Advanced Low (AL) · *2026.09*
+- **데이터분석 준전문가(ADsP)** · 한국데이터산업진흥원 · *2024.09*

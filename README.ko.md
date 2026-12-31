@@ -3,6 +3,7 @@
 스타트업에서 AI 사업 기획에 참여하고 MVP용 모델을 개발했습니다. 현재는 **경희대학교** 대학원에서 의료 AI를 연구하며, 특히 [뇌파 기반 뇌 네트워크 분석](https://doi.org/10.3389/fnhum.2026.1777965)과 [뇌파 파운데이션 모델](https://github.com/leeminjae007/DualBrain)에 관심을 두고 있습니다. 여러 연구에서 **뇌파(EEG)·심전도(ECG)·근전도(EMG)** 데이터를 직접 전처리했습니다.
 
 <p>
+  <a href="https://leeminjae007.github.io/ko/" title="개인 홈페이지"><img src="./icons/homepage.svg" width="32" height="32" alt="개인 홈페이지"></a>&nbsp;&nbsp;
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/min-jae-lee007/" title="LinkedIn"><img src="./icons/linkedin.svg" width="32" height="32" alt="LinkedIn"></a>&nbsp;&nbsp;
   <a href="https://github.com/leeminjae007" title="English"><img src="./icons/en.svg" width="32" height="32" alt="English"></a>
@@ -42,7 +43,7 @@
 
 2. **Min Jae Lee**, Gang Wang, Won Hee Lee  
    [Topological resilience of EEG-based functional networks during virtual reality-induced emotional states](https://doi.org/10.3389/fnhum.2026.1777965)  
-   *Frontiers in Human Neuroscience*, 20, 1777965 (2026)
+   *Frontiers in Human Neuroscience*, 20, 1777965 (2026) · [코드](https://github.com/leeminjae007/vr-resilience)
 
 3. Hye Jeong Jo, **Min Jae Lee**, Won Hee Lee  
    [Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition](https://doi.org/10.1038/s41598-025-23573-z)  
@@ -54,12 +55,14 @@
 
 5. **Min Jae Lee**, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee  
    EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality  
-   *Frontiers in Human Neuroscience* **(Under Review)**
+   *Frontiers in Human Neuroscience* **(심사 중)** · [코드](https://github.com/leeminjae007/vr-gayageum-eeg)
 
 ## 🔬 연구 프로젝트
 
 - **[DualBrain](https://github.com/leeminjae007/DualBrain)** · 633만 개의 파라미터로 7개 과제, 11개 데이터셋에서 **평균 균형 정확도 73.68%**를 기록한 뇌파 파운데이션 모델입니다.
 - **[EEG-JEPA](https://github.com/leeminjae007/EEG-JEPA)** · 전극 위치와 시간을 기준으로 신호 일부를 가리고, 주변 신호로 가려진 구간의 잠재 표현을 예측합니다.
+- **[VR Resilience](https://github.com/leeminjae007/vr-resilience)** · 뇌파 네트워크에서 노드를 하나씩 제거하며 긍정·중립·부정 감정에 따라 연결성이 어떻게 달라지는지 분석합니다.
+- **[VR Gayageum EEG](https://github.com/leeminjae007/vr-gayageum-eeg)** · 실제 가야금을 연주할 때와 촉각 피드백이 다른 세 가지 VR 환경에서 연주할 때의 뇌파를 비교합니다.
 - **[VR-EEG](https://github.com/leeminjae007/VR-EEG-code)** · 뇌파의 기능적 연결성과 그래프 지표로 가상현실에서 경험한 감정을 분류합니다.
 - **[생체신호 전처리](https://github.com/leeminjae007/Bio-signal-preprocessing)** · 심전도와 근전도 전처리에 사용한 도구와 예제를 정리했습니다.
 

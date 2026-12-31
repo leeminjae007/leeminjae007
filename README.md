@@ -3,6 +3,7 @@
 At a startup, I helped develop business plans for AI products and built models for MVPs. I now research medical AI as a graduate student at **Kyung Hee University**, focusing on [EEG-based brain network analysis](https://doi.org/10.3389/fnhum.2026.1777965) and [EEG foundation models](https://github.com/leeminjae007/DualBrain).
 
 <p>
+  <a href="https://leeminjae007.github.io/" title="Academic homepage"><img src="./icons/homepage.svg" width="32" height="32" alt="Academic homepage"></a>&nbsp;&nbsp;
   <a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" title="Google Scholar"><img src="./icons/scholar.svg" width="32" height="32" alt="Google Scholar"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/min-jae-lee007/" title="LinkedIn"><img src="./icons/linkedin.svg" width="32" height="32" alt="LinkedIn"></a>&nbsp;&nbsp;
   <a href="https://github.com/leeminjae007/leeminjae007/blob/main/README.ko.md" title="한국어"><img src="./icons/ko.svg" width="32" height="32" alt="한국어"></a>
@@ -41,7 +42,7 @@ At a startup, I helped develop business plans for AI products and built models f
 
 2. **Min Jae Lee**, Gang Wang, Won Hee Lee  
    [Topological resilience of EEG-based functional networks during virtual reality-induced emotional states](https://doi.org/10.3389/fnhum.2026.1777965)  
-   *Frontiers in Human Neuroscience*, 20, 1777965 (2026)
+   *Frontiers in Human Neuroscience*, 20, 1777965 (2026) · [Code](https://github.com/leeminjae007/vr-resilience)
 
 3. Hye Jeong Jo, **Min Jae Lee**, Won Hee Lee  
    [Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition](https://doi.org/10.1038/s41598-025-23573-z)  
@@ -53,12 +54,14 @@ At a startup, I helped develop business plans for AI products and built models f
 
 5. **Min Jae Lee**, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee  
    EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality  
-   *Frontiers in Human Neuroscience* **(Under Review)**
+   *Frontiers in Human Neuroscience* **(Under review)** · [Code](https://github.com/leeminjae007/vr-gayageum-eeg)
 
 ## 🔬 Projects
 
 - **[DualBrain](https://github.com/leeminjae007/DualBrain)** · The 6.33M-parameter encoder achieved **73.68% mean balanced accuracy** across 11 datasets and 7 tasks.
 - **[EEG-JEPA](https://github.com/leeminjae007/EEG-JEPA)** · Predicts masked EEG representations from nearby signals using electrode coordinates.
+- **[VR Resilience](https://github.com/leeminjae007/vr-resilience)** · Compares how well EEG networks stay connected after node removal across positive, neutral and negative VR experiences.
+- **[VR Gayageum EEG](https://github.com/leeminjae007/vr-gayageum-eeg)** · Compares EEG during physical gayageum playing with three VR conditions using real strings, vibration or no tactile feedback.
 - **[VR-EEG](https://github.com/leeminjae007/VR-EEG-code)** · EEG connectivity and graph analysis for emotion recognition in virtual reality.
 - **[Biosignal preprocessing](https://github.com/leeminjae007/Bio-signal-preprocessing)** · Tools and examples for processing ECG and EMG recordings.
 
